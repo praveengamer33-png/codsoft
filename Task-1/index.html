@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student portfolio showcasing education, skills, projects, and contact information.">
+  <title>Portfolio | Your Name</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">PORT<span>FOLIO.</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Your Name<span>.</span></h1>
+        <h2>College Student <span class="muted">| Aspiring Professional</span></h2>
+        <p class="hero-text">I am a curious and motivated student who enjoys learning, solving problems, and building.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore My Work</a>
+          <a class="button button-outline" href="#contact">Get In Touch</a>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Student portfolio illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="avatar">YN</div>
+          <p class="card-label">STUDENT. CREATOR. LEARNER.</p>
+          <h3>Building my<br>future, one step<br>at a time.</h3>
+          <span class="card-star" aria-hidden="true">*</span>
+        </div>
+        <span class="floating-tag tag-top">Always learning</span>
+        <span class="floating-tag tag-bottom">Open to opportunities</span>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">01/ABOUT ME</p>
+          <h2 class="section-title">A little about <span>myself.</span></h2>
+        </div>
+        <div class="about-content">
+          <p>I am a college student with an interest in technology, creativity, and continuous learning. I enjoy working on practical projects, collaborating with others, and improving my skills through hands-on experience.</p>
+          <p>My goal is to begin my career in a role where I can contribute, learn from experienced people, and grow professionally.</p>
+          <a class="text-link" href="#contact">Let's connect <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="eyebrow">02/EDUCATION</p>
+      <h2 class="section-title">My learning <span>journey.</span></h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-date">2023–2026</span>
+          <div>
+            <h3>B.E. CSE</h3>
+            <p class="institution">SKCET</p>
+            <p>Studied C++, Java, HTML, CSS, and JavaScript.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-date">2021–2023</span>
+          <div>
+            <h3>Higher Secondary Education</h3>
+            <p class="institution">Your School Name</p>
+            <p>Add your group, school name, and any academic achievements.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="skills">
+      <div class="container">
+        <p class="eyebrow">03/WHAT I KNOW</p>
+        <h2 class="section-title">Skills &amp; <span>interests.</span></h2>
+        <div class="skills-grid">
+          <article class="skill-card"><span>01</span><h3>Web Development</h3><p>HTML, CSS, Bootstrap, and JavaScript basics.</p></article>
+          <article class="skill-card"><span>02</span><h3>Programming</h3><p>Java and C++.</p></article>
+          <article class="skill-card"><span>03</span><h3>Digital Marketing</h3><p>SEO, keyword research, content, and social media.</p></article>
+          <article class="skill-card"><span>04</span><h3>Design &amp; Tools</h3><p>Figma, Canva, VS Code, GitHub, and MS Office.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">04/SELECTED WORK</p>
+      <h2 class="section-title">Projects I've <span>worked on.</span></h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual visual-one">01</div>
+          <div class="project-info">
+            <p class="project-type">WEB APPLICATION</p>
+            <h3>AgriConnect</h3>
+            <p>A concept web platform that helps farmers connect directly with consumers and showcase agricultural products.</p>
+            <a href="#" class="text-link">View project <span>→</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-two">02</div>
+          <div class="project-info">
+            <p class="project-type">RESEARCH / DESIGN</p>
+            <h3>Digital Marketing Project</h3>
+            <p>A sample SEO or social media campaign. Add your business goal, contribution, and outcome.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-three">03</div>
+          <div class="project-info">
+            <p class="project-type">PORTFOLIO</p>
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio website highlighting my learning journey, skills, and work.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">05/CONTACT</p>
+          <h2 class="section-title">Have an opportunity?<br><span>Let's talk.</span></h2>
+          <p class="contact-note">I am happy to connect about internships, entry-level roles, collaboration, and learning opportunities.</p>
+        </div>
+        <div class="contact-card">
+          <p class="contact-label">EMAIL</p><a href="mailto:your.email@example.com">your.email@example.com</a>
+          <p class="contact-label">LOCATION</p><p>Your City, Your State</p>
+          <p class="contact-label">LINKEDIN</p><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">linkedin.com/in/your-profile ↗</a>
+          <a class="button button-primary contact-button" href="mailto:your.email@example.com">Send an Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#home">PORT<span>FOLIO.</span></a>
+      <p>Designed &amp; built by Your Name · <span id="year"></span></p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="index.js"></script>
+</body>
+</html>
